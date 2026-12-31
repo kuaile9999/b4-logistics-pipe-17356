@@ -1,0 +1,45 @@
+test_01_list_hubs_v1 (test_outputs.DispatchPipeTests.test_01_list_hubs_v1) ... ok
+test_02_read_raw_events_v1 (test_outputs.DispatchPipeTests.test_02_read_raw_events_v1) ... ok
+test_03_get_checkpoint_v1 (test_outputs.DispatchPipeTests.test_03_get_checkpoint_v1) ... ok
+test_04_get_hub_report_preserves_v1_keys (test_outputs.DispatchPipeTests.test_04_get_hub_report_preserves_v1_keys) ... ok
+test_05_list_hub_reports_v1 (test_outputs.DispatchPipeTests.test_05_list_hub_reports_v1) ... ok
+test_06_list_dlq_initially_empty_v1 (test_outputs.DispatchPipeTests.test_06_list_dlq_initially_empty_v1) ... ok
+test_07_list_processed_events_initially_empty_v1 (test_outputs.DispatchPipeTests.test_07_list_processed_events_initially_empty_v1) ... ok
+test_08_list_lineage_has_genesis_v1 (test_outputs.DispatchPipeTests.test_08_list_lineage_has_genesis_v1) ... ok
+test_09_validator_rejects_negative_delay (test_outputs.DispatchPipeTests.test_09_validator_rejects_negative_delay) ... ok
+test_10_validator_rejects_bool_delay_and_zero_weight (test_outputs.DispatchPipeTests.test_10_validator_rejects_bool_delay_and_zero_weight) ... ok
+test_11_validator_rejects_unknown_hub_and_invalid_type (test_outputs.DispatchPipeTests.test_11_validator_rejects_unknown_hub_and_invalid_type) ... ok
+test_12_validator_rejects_naive_timestamp_and_non_dict (test_outputs.DispatchPipeTests.test_12_validator_rejects_naive_timestamp_and_non_dict) ... ok
+test_13_validator_normalizes_utc_offset (test_outputs.DispatchPipeTests.test_13_validator_normalizes_utc_offset) ... ok
+test_14_invalid_rows_quarantined_without_aborting_valid_rows (test_outputs.DispatchPipeTests.test_14_invalid_rows_quarantined_without_aborting_valid_rows) ... ok
+test_15_quarantine_event_is_idempotent_on_raw_seq (test_outputs.DispatchPipeTests.test_15_quarantine_event_is_idempotent_on_raw_seq) ... ok
+test_16_replay_dlq_event_repairs_and_updates_rollup (test_outputs.DispatchPipeTests.test_16_replay_dlq_event_repairs_and_updates_rollup) ... ok
+test_17_normalize_utc_and_subtract_minutes_reject_naive (test_outputs.DispatchPipeTests.test_17_normalize_utc_and_subtract_minutes_reject_naive) ... ok
+test_18_late_scan_within_tolerance_is_accepted (test_outputs.DispatchPipeTests.test_18_late_scan_within_tolerance_is_accepted) ... ok
+test_19_late_scan_outside_tolerance_is_quarantined (test_outputs.DispatchPipeTests.test_19_late_scan_outside_tolerance_is_quarantined) ... ok
+test_20_exact_watermark_cutoff_boundary_accepted (test_outputs.DispatchPipeTests.test_20_exact_watermark_cutoff_boundary_accepted) ... ok
+test_21_checkpoint_advances_monotonically (test_outputs.DispatchPipeTests.test_21_checkpoint_advances_monotonically) ... ok
+test_22_checkpoint_seq_regression_rejected (test_outputs.DispatchPipeTests.test_22_checkpoint_seq_regression_rejected) ... ok
+test_23_checkpoint_watermark_regression_rejected (test_outputs.DispatchPipeTests.test_23_checkpoint_watermark_regression_rejected) ... ok
+test_24_chunked_paginated_etl_matches_single_pass (test_outputs.DispatchPipeTests.test_24_chunked_paginated_etl_matches_single_pass) ... ok
+test_25_duplicate_event_ids_skipped_not_double_counted (test_outputs.DispatchPipeTests.test_25_duplicate_event_ids_skipped_not_double_counted) ... ok
+test_26_idempotent_rerun_from_seq_zero_produces_identical_reports (test_outputs.DispatchPipeTests.test_26_idempotent_rerun_from_seq_zero_produces_identical_reports) ... ok
+test_27_exact_parcel_and_delay_minute_conservation (test_outputs.DispatchPipeTests.test_27_exact_parcel_and_delay_minute_conservation) ... ok
+test_28_sla_breach_boundary_strictly_greater_than_threshold (test_outputs.DispatchPipeTests.test_28_sla_breach_boundary_strictly_greater_than_threshold) ... ok
+test_29_v1_report_keys_preserved_after_etl (test_outputs.DispatchPipeTests.test_29_v1_report_keys_preserved_after_etl) ... ok
+test_30_concurrent_12_thread_dedup_inserts_exactly_once (test_outputs.DispatchPipeTests.test_30_concurrent_12_thread_dedup_inserts_exactly_once) ... ok
+test_31_mid_batch_failure_rolls_back_all_tables_atomically (test_outputs.DispatchPipeTests.test_31_mid_batch_failure_rolls_back_all_tables_atomically) ... ok
+test_32_empty_batch_is_safe_noop (test_outputs.DispatchPipeTests.test_32_empty_batch_is_safe_noop) ... ok
+test_33_lineage_chain_valid_after_batches (test_outputs.DispatchPipeTests.test_33_lineage_chain_valid_after_batches) ... ok
+test_34_lineage_chain_detects_forged_prev_hash_with_recomputed_entry_hash (test_outputs.DispatchPipeTests.test_34_lineage_chain_detects_forged_prev_hash_with_recomputed_entry_hash) ... ok
+test_35_lineage_chain_detects_tampered_payload_hash (test_outputs.DispatchPipeTests.test_35_lineage_chain_detects_tampered_payload_hash) ... ok
+test_36_all_four_hub_rollups_exact_values (test_outputs.DispatchPipeTests.test_36_all_four_hub_rollups_exact_values) ... ok
+test_37_validator_rejects_missing_parcel_id (test_outputs.DispatchPipeTests.test_37_validator_rejects_missing_parcel_id) ... ok
+test_38_negative_lateness_tolerance_rejected (test_outputs.DispatchPipeTests.test_38_negative_lateness_tolerance_rejected) ... ok
+test_39_replay_invalid_patch_leaves_dlq_quarantined (test_outputs.DispatchPipeTests.test_39_replay_invalid_patch_leaves_dlq_quarantined) ... ok
+test_40_full_end_to_end_pipeline_lifecycle (test_outputs.DispatchPipeTests.test_40_full_end_to_end_pipeline_lifecycle) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 1.317s
+
+OK

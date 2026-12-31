@@ -1,0 +1,30 @@
+{
+  "checkpoints": [
+    {
+      "checkpoint": "m1",
+      "passed": true,
+      "duration_ms": 39
+    },
+    {
+      "checkpoint": "m2",
+      "passed": true,
+      "duration_ms": 53
+    },
+    {
+      "checkpoint": "m3",
+      "passed": true,
+      "duration_ms": 44
+    },
+    {
+      "checkpoint": "m4",
+      "passed": true,
+      "duration_ms": 107
+    },
+    {
+      "checkpoint": "m5",
+      "passed": true,
+      "duration_ms": 47
+    }
+  ],
+  "all_passed": true
+}

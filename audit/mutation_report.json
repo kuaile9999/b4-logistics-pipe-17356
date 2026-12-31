@@ -1,0 +1,210 @@
+{
+  "total": 12,
+  "killed": 12,
+  "kill_rate_pct": 100.0,
+  "mutants": [
+    {
+      "id": "M01",
+      "file": "dedup_store.py",
+      "description": "duplicate event counted twice",
+      "killed": true,
+      "failures": 5,
+      "errors": 0,
+      "killed_by": [
+        "test_14_invalid_rows_quarantined_without_aborting_valid_rows",
+        "test_25_duplicate_event_ids_skipped_not_double_counted",
+        "test_26_idempotent_rerun_from_seq_zero_produces_identical_reports",
+        "test_30_concurrent_12_thread_dedup_inserts_exactly_once",
+        "test_40_full_end_to_end_pipeline_lifecycle"
+      ]
+    },
+    {
+      "id": "M02",
+      "file": "hub_agg.py",
+      "description": "late scan dropped instead of quarantined",
+      "killed": true,
+      "failures": 3,
+      "errors": 0,
+      "killed_by": [
+        "test_19_late_scan_outside_tolerance_is_quarantined",
+        "test_24_chunked_paginated_etl_matches_single_pass",
+        "test_40_full_end_to_end_pipeline_lifecycle"
+      ]
+    },
+    {
+      "id": "M03",
+      "file": "hub_agg.py",
+      "description": "invalid row poisons batch",
+      "killed": true,
+      "failures": 0,
+      "errors": 21,
+      "killed_by": [
+        "test_14_invalid_rows_quarantined_without_aborting_valid_rows",
+        "test_16_replay_dlq_event_repairs_and_updates_rollup",
+        "test_18_late_scan_within_tolerance_is_accepted",
+        "test_19_late_scan_outside_tolerance_is_quarantined",
+        "test_20_exact_watermark_cutoff_boundary_accepted",
+        "test_21_checkpoint_advances_monotonically",
+        "test_22_checkpoint_seq_regression_rejected",
+        "test_23_checkpoint_watermark_regression_rejected",
+        "test_24_chunked_paginated_etl_matches_single_pass",
+        "test_25_duplicate_event_ids_skipped_not_double_counted",
+        "test_26_idempotent_rerun_from_seq_zero_produces_identical_reports",
+        "test_27_exact_parcel_and_delay_minute_conservation",
+        "test_28_sla_breach_boundary_strictly_greater_than_threshold",
+        "test_29_v1_report_keys_preserved_after_etl",
+        "test_32_empty_batch_is_safe_noop",
+        "test_33_lineage_chain_valid_after_batches",
+        "test_34_lineage_chain_detects_forged_prev_hash_with_recomputed_entry_hash",
+        "test_35_lineage_chain_detects_tampered_payload_hash",
+        "test_36_all_four_hub_rollups_exact_values",
+        "test_39_replay_invalid_patch_leaves_dlq_quarantined",
+        "test_40_full_end_to_end_pipeline_lifecycle"
+      ]
+    },
+    {
+      "id": "M04",
+      "file": "hub_agg.py",
+      "description": "hub count drift",
+      "killed": true,
+      "failures": 3,
+      "errors": 0,
+      "killed_by": [
+        "test_27_exact_parcel_and_delay_minute_conservation",
+        "test_36_all_four_hub_rollups_exact_values",
+        "test_40_full_end_to_end_pipeline_lifecycle"
+      ]
+    },
+    {
+      "id": "M05",
+      "file": "event_reader.py",
+      "description": "checkpoint regression",
+      "killed": true,
+      "failures": 1,
+      "errors": 0,
+      "killed_by": [
+        "test_22_checkpoint_seq_regression_rejected"
+      ]
+    },
+    {
+      "id": "M06",
+      "file": "dlq_box.py",
+      "description": "DLQ dropped on quarantine",
+      "killed": true,
+      "failures": 0,
+      "errors": 22,
+      "killed_by": [
+        "test_14_invalid_rows_quarantined_without_aborting_valid_rows",
+        "test_15_quarantine_event_is_idempotent_on_raw_seq",
+        "test_16_replay_dlq_event_repairs_and_updates_rollup",
+        "test_18_late_scan_within_tolerance_is_accepted",
+        "test_19_late_scan_outside_tolerance_is_quarantined",
+        "test_20_exact_watermark_cutoff_boundary_accepted",
+        "test_21_checkpoint_advances_monotonically",
+        "test_22_checkpoint_seq_regression_rejected",
+        "test_23_checkpoint_watermark_regression_rejected",
+        "test_24_chunked_paginated_etl_matches_single_pass",
+        "test_25_duplicate_event_ids_skipped_not_double_counted",
+        "test_26_idempotent_rerun_from_seq_zero_produces_identical_reports",
+        "test_27_exact_parcel_and_delay_minute_conservation",
+        "test_28_sla_breach_boundary_strictly_greater_than_threshold",
+        "test_29_v1_report_keys_preserved_after_etl",
+        "test_32_empty_batch_is_safe_noop",
+        "test_33_lineage_chain_valid_after_batches",
+        "test_34_lineage_chain_detects_forged_prev_hash_with_recomputed_entry_hash",
+        "test_35_lineage_chain_detects_tampered_payload_hash",
+        "test_36_all_four_hub_rollups_exact_values",
+        "test_39_replay_invalid_patch_leaves_dlq_quarantined",
+        "test_40_full_end_to_end_pipeline_lifecycle"
+      ]
+    },
+    {
+      "id": "M07",
+      "file": "hub_agg.py",
+      "description": "non-idempotent rerun",
+      "killed": true,
+      "failures": 4,
+      "errors": 0,
+      "killed_by": [
+        "test_26_idempotent_rerun_from_seq_zero_produces_identical_reports",
+        "test_27_exact_parcel_and_delay_minute_conservation",
+        "test_36_all_four_hub_rollups_exact_values",
+        "test_40_full_end_to_end_pipeline_lifecycle"
+      ]
+    },
+    {
+      "id": "M08",
+      "file": "db.py",
+      "description": "UTC cutoff skew",
+      "killed": true,
+      "failures": 10,
+      "errors": 0,
+      "killed_by": [
+        "test_13_validator_normalizes_utc_offset",
+        "test_14_invalid_rows_quarantined_without_aborting_valid_rows",
+        "test_17_normalize_utc_and_subtract_minutes_reject_naive",
+        "test_18_late_scan_within_tolerance_is_accepted",
+        "test_19_late_scan_outside_tolerance_is_quarantined",
+        "test_21_checkpoint_advances_monotonically",
+        "test_24_chunked_paginated_etl_matches_single_pass",
+        "test_25_duplicate_event_ids_skipped_not_double_counted",
+        "test_36_all_four_hub_rollups_exact_values",
+        "test_40_full_end_to_end_pipeline_lifecycle"
+      ]
+    },
+    {
+      "id": "M09",
+      "file": "hub_agg.py",
+      "description": "partial commit rollback leak",
+      "killed": true,
+      "failures": 2,
+      "errors": 0,
+      "killed_by": [
+        "test_31_mid_batch_failure_rolls_back_all_tables_atomically",
+        "test_40_full_end_to_end_pipeline_lifecycle"
+      ]
+    },
+    {
+      "id": "M10",
+      "file": "validator.py",
+      "description": "negative delay slip",
+      "killed": true,
+      "failures": 7,
+      "errors": 2,
+      "killed_by": [
+        "test_09_validator_rejects_negative_delay",
+        "test_10_validator_rejects_bool_delay_and_zero_weight",
+        "test_14_invalid_rows_quarantined_without_aborting_valid_rows",
+        "test_16_replay_dlq_event_repairs_and_updates_rollup",
+        "test_24_chunked_paginated_etl_matches_single_pass",
+        "test_25_duplicate_event_ids_skipped_not_double_counted",
+        "test_36_all_four_hub_rollups_exact_values",
+        "test_39_replay_invalid_patch_leaves_dlq_quarantined",
+        "test_40_full_end_to_end_pipeline_lifecycle"
+      ]
+    },
+    {
+      "id": "M11",
+      "file": "hub_agg.py",
+      "description": "broken lineage prev_hash",
+      "killed": true,
+      "failures": 1,
+      "errors": 0,
+      "killed_by": [
+        "test_34_lineage_chain_detects_forged_prev_hash_with_recomputed_entry_hash"
+      ]
+    },
+    {
+      "id": "M12",
+      "file": "hub_agg.py",
+      "description": "v1 report break",
+      "killed": true,
+      "failures": 1,
+      "errors": 1,
+      "killed_by": [
+        "test_04_get_hub_report_preserves_v1_keys",
+        "test_28_sla_breach_boundary_strictly_greater_than_threshold"
+      ]
+    }
+  ]
+}

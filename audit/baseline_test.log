@@ -1,0 +1,542 @@
+test_01_list_hubs_v1 (test_outputs.DispatchPipeTests.test_01_list_hubs_v1) ... ok
+test_02_read_raw_events_v1 (test_outputs.DispatchPipeTests.test_02_read_raw_events_v1) ... ok
+test_03_get_checkpoint_v1 (test_outputs.DispatchPipeTests.test_03_get_checkpoint_v1) ... ok
+test_04_get_hub_report_preserves_v1_keys (test_outputs.DispatchPipeTests.test_04_get_hub_report_preserves_v1_keys) ... ok
+test_05_list_hub_reports_v1 (test_outputs.DispatchPipeTests.test_05_list_hub_reports_v1) ... ok
+test_06_list_dlq_initially_empty_v1 (test_outputs.DispatchPipeTests.test_06_list_dlq_initially_empty_v1) ... ok
+test_07_list_processed_events_initially_empty_v1 (test_outputs.DispatchPipeTests.test_07_list_processed_events_initially_empty_v1) ... ok
+test_08_list_lineage_has_genesis_v1 (test_outputs.DispatchPipeTests.test_08_list_lineage_has_genesis_v1) ... ok
+test_09_validator_rejects_negative_delay (test_outputs.DispatchPipeTests.test_09_validator_rejects_negative_delay) ... ERROR
+test_10_validator_rejects_bool_delay_and_zero_weight (test_outputs.DispatchPipeTests.test_10_validator_rejects_bool_delay_and_zero_weight) ... ERROR
+test_11_validator_rejects_unknown_hub_and_invalid_type (test_outputs.DispatchPipeTests.test_11_validator_rejects_unknown_hub_and_invalid_type) ... ERROR
+test_12_validator_rejects_naive_timestamp_and_non_dict (test_outputs.DispatchPipeTests.test_12_validator_rejects_naive_timestamp_and_non_dict) ... ERROR
+test_13_validator_normalizes_utc_offset (test_outputs.DispatchPipeTests.test_13_validator_normalizes_utc_offset) ... ERROR
+test_14_invalid_rows_quarantined_without_aborting_valid_rows (test_outputs.DispatchPipeTests.test_14_invalid_rows_quarantined_without_aborting_valid_rows) ... ERROR
+test_15_quarantine_event_is_idempotent_on_raw_seq (test_outputs.DispatchPipeTests.test_15_quarantine_event_is_idempotent_on_raw_seq) ... ERROR
+test_16_replay_dlq_event_repairs_and_updates_rollup (test_outputs.DispatchPipeTests.test_16_replay_dlq_event_repairs_and_updates_rollup) ... ERROR
+test_17_normalize_utc_and_subtract_minutes_reject_naive (test_outputs.DispatchPipeTests.test_17_normalize_utc_and_subtract_minutes_reject_naive) ... FAIL
+test_18_late_scan_within_tolerance_is_accepted (test_outputs.DispatchPipeTests.test_18_late_scan_within_tolerance_is_accepted) ... ERROR
+test_19_late_scan_outside_tolerance_is_quarantined (test_outputs.DispatchPipeTests.test_19_late_scan_outside_tolerance_is_quarantined) ... ERROR
+test_20_exact_watermark_cutoff_boundary_accepted (test_outputs.DispatchPipeTests.test_20_exact_watermark_cutoff_boundary_accepted) ... ERROR
+test_21_checkpoint_advances_monotonically (test_outputs.DispatchPipeTests.test_21_checkpoint_advances_monotonically) ... ERROR
+test_22_checkpoint_seq_regression_rejected (test_outputs.DispatchPipeTests.test_22_checkpoint_seq_regression_rejected) ... ERROR
+test_23_checkpoint_watermark_regression_rejected (test_outputs.DispatchPipeTests.test_23_checkpoint_watermark_regression_rejected) ... ERROR
+test_24_chunked_paginated_etl_matches_single_pass (test_outputs.DispatchPipeTests.test_24_chunked_paginated_etl_matches_single_pass) ... ERROR
+test_25_duplicate_event_ids_skipped_not_double_counted (test_outputs.DispatchPipeTests.test_25_duplicate_event_ids_skipped_not_double_counted) ... ERROR
+test_26_idempotent_rerun_from_seq_zero_produces_identical_reports (test_outputs.DispatchPipeTests.test_26_idempotent_rerun_from_seq_zero_produces_identical_reports) ... ERROR
+test_27_exact_parcel_and_delay_minute_conservation (test_outputs.DispatchPipeTests.test_27_exact_parcel_and_delay_minute_conservation) ... ERROR
+test_28_sla_breach_boundary_strictly_greater_than_threshold (test_outputs.DispatchPipeTests.test_28_sla_breach_boundary_strictly_greater_than_threshold) ... ERROR
+test_29_v1_report_keys_preserved_after_etl (test_outputs.DispatchPipeTests.test_29_v1_report_keys_preserved_after_etl) ... ERROR
+test_30_concurrent_12_thread_dedup_inserts_exactly_once (test_outputs.DispatchPipeTests.test_30_concurrent_12_thread_dedup_inserts_exactly_once) ... Exception in thread Thread-10 (worker):
+Exception in thread Thread-4 (worker):
+Exception in thread Thread-8 (worker):
+Exception in thread Thread-3 (worker):
+Exception in thread Thread-6 (worker):
+Exception in thread Thread-12 (worker):
+Exception in thread Thread-5 (worker):
+Traceback (most recent call last):
+Exception in thread Thread-1 (worker):
+Exception in thread Thread-7 (worker):
+Traceback (most recent call last):
+Exception in thread Thread-2 (worker):
+Exception in thread Thread-9 (worker):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "<HOST_PATH>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "<HOST_PATH>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+Traceback (most recent call last):
+Exception in thread Thread-11 (worker):
+  File "<HOST_PATH>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "<HOST_PATH>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+Traceback (most recent call last):
+  File "<HOST_PATH>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "<HOST_PATH>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+Traceback (most recent call last):
+  File "<HOST_PATH>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "<HOST_PATH>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/tests/test_outputs.py", line 282, in worker
+    ok = self.dedup.record_processed_event(tc, evt, "RACE-BATCH")
+  File "<HOST_PATH>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "<HOST_PATH>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "<HOST_PATH>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOST_PATH>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOST_PATH>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "<PKG_ROOT>/tests/test_outputs.py", line 282, in worker
+    ok = self.dedup.record_processed_event(tc, evt, "RACE-BATCH")
+  File "<HOST_PATH>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOST_PATH>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "<HOST_PATH>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOST_PATH>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/dedup_store.py", line 21, in record_processed_event
+    raise NotImplementedError("record_processed_event not implemented in baseline")
+  File "<HOST_PATH>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOST_PATH>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/tests/test_outputs.py", line 282, in worker
+    ok = self.dedup.record_processed_event(tc, evt, "RACE-BATCH")
+  File "<PKG_ROOT>/environment/app/dedup_store.py", line 21, in record_processed_event
+    raise NotImplementedError("record_processed_event not implemented in baseline")
+  File "<HOST_PATH>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOST_PATH>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/tests/test_outputs.py", line 282, in worker
+    ok = self.dedup.record_processed_event(tc, evt, "RACE-BATCH")
+  File "<HOST_PATH>", line 1083, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "<PKG_ROOT>/tests/test_outputs.py", line 282, in worker
+    ok = self.dedup.record_processed_event(tc, evt, "RACE-BATCH")
+  File "<HOST_PATH>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/tests/test_outputs.py", line 282, in worker
+    ok = self.dedup.record_processed_event(tc, evt, "RACE-BATCH")
+  File "<PKG_ROOT>/tests/test_outputs.py", line 282, in worker
+    ok = self.dedup.record_processed_event(tc, evt, "RACE-BATCH")
+NotImplementedError: record_processed_event not implemented in baseline
+  File "<PKG_ROOT>/tests/test_outputs.py", line 282, in worker
+    ok = self.dedup.record_processed_event(tc, evt, "RACE-BATCH")
+  File "<PKG_ROOT>/tests/test_outputs.py", line 282, in worker
+    ok = self.dedup.record_processed_event(tc, evt, "RACE-BATCH")
+  File "<PKG_ROOT>/environment/app/dedup_store.py", line 21, in record_processed_event
+    raise NotImplementedError("record_processed_event not implemented in baseline")
+  File "<PKG_ROOT>/tests/test_outputs.py", line 282, in worker
+    ok = self.dedup.record_processed_event(tc, evt, "RACE-BATCH")
+  File "<HOST_PATH>", line 1025, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/dedup_store.py", line 21, in record_processed_event
+    raise NotImplementedError("record_processed_event not implemented in baseline")
+NotImplementedError: record_processed_event not implemented in baseline
+  File "<PKG_ROOT>/environment/app/dedup_store.py", line 21, in record_processed_event
+    raise NotImplementedError("record_processed_event not implemented in baseline")
+  File "<PKG_ROOT>/tests/test_outputs.py", line 282, in worker
+    ok = self.dedup.record_processed_event(tc, evt, "RACE-BATCH")
+  File "<PKG_ROOT>/environment/app/dedup_store.py", line 21, in record_processed_event
+    raise NotImplementedError("record_processed_event not implemented in baseline")
+NotImplementedError: record_processed_event not implemented in baseline
+  File "<PKG_ROOT>/environment/app/dedup_store.py", line 21, in record_processed_event
+    raise NotImplementedError("record_processed_event not implemented in baseline")
+  File "<PKG_ROOT>/environment/app/dedup_store.py", line 21, in record_processed_event
+    raise NotImplementedError("record_processed_event not implemented in baseline")
+  File "<PKG_ROOT>/tests/test_outputs.py", line 282, in worker
+    ok = self.dedup.record_processed_event(tc, evt, "RACE-BATCH")
+  File "<PKG_ROOT>/environment/app/dedup_store.py", line 21, in record_processed_event
+    raise NotImplementedError("record_processed_event not implemented in baseline")
+  File "<PKG_ROOT>/environment/app/dedup_store.py", line 21, in record_processed_event
+    raise NotImplementedError("record_processed_event not implemented in baseline")
+NotImplementedError: record_processed_event not implemented in baseline
+NotImplementedError: record_processed_event not implemented in baseline
+  File "<PKG_ROOT>/environment/app/dedup_store.py", line 21, in record_processed_event
+    raise NotImplementedError("record_processed_event not implemented in baseline")
+  File "<PKG_ROOT>/environment/app/dedup_store.py", line 21, in record_processed_event
+    raise NotImplementedError("record_processed_event not implemented in baseline")
+NotImplementedError: record_processed_event not implemented in baseline
+NotImplementedError: record_processed_event not implemented in baseline
+NotImplementedError: record_processed_event not implemented in baseline
+NotImplementedError: record_processed_event not implemented in baseline
+NotImplementedError: record_processed_event not implemented in baseline
+NotImplementedError: record_processed_event not implemented in baseline
+NotImplementedError: record_processed_event not implemented in baseline
+FAIL
+test_31_mid_batch_failure_rolls_back_all_tables_atomically (test_outputs.DispatchPipeTests.test_31_mid_batch_failure_rolls_back_all_tables_atomically) ... ok
+test_32_empty_batch_is_safe_noop (test_outputs.DispatchPipeTests.test_32_empty_batch_is_safe_noop) ... ERROR
+test_33_lineage_chain_valid_after_batches (test_outputs.DispatchPipeTests.test_33_lineage_chain_valid_after_batches) ... ERROR
+test_34_lineage_chain_detects_forged_prev_hash_with_recomputed_entry_hash (test_outputs.DispatchPipeTests.test_34_lineage_chain_detects_forged_prev_hash_with_recomputed_entry_hash) ... ERROR
+test_35_lineage_chain_detects_tampered_payload_hash (test_outputs.DispatchPipeTests.test_35_lineage_chain_detects_tampered_payload_hash) ... ERROR
+test_36_all_four_hub_rollups_exact_values (test_outputs.DispatchPipeTests.test_36_all_four_hub_rollups_exact_values) ... ERROR
+test_37_validator_rejects_missing_parcel_id (test_outputs.DispatchPipeTests.test_37_validator_rejects_missing_parcel_id) ... ERROR
+test_38_negative_lateness_tolerance_rejected (test_outputs.DispatchPipeTests.test_38_negative_lateness_tolerance_rejected) ... ERROR
+test_39_replay_invalid_patch_leaves_dlq_quarantined (test_outputs.DispatchPipeTests.test_39_replay_invalid_patch_leaves_dlq_quarantined) ... ERROR
+test_40_full_end_to_end_pipeline_lifecycle (test_outputs.DispatchPipeTests.test_40_full_end_to_end_pipeline_lifecycle) ... ERROR
+
+======================================================================
+ERROR: test_09_validator_rejects_negative_delay (test_outputs.DispatchPipeTests.test_09_validator_rejects_negative_delay)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 118, in test_09_validator_rejects_negative_delay
+    self.validator.validate_scan_event(self._valid_event(delay_minutes=-5))
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/validator.py", line 12, in validate_scan_event
+    raise NotImplementedError("validate_scan_event not implemented in baseline")
+NotImplementedError: validate_scan_event not implemented in baseline
+
+======================================================================
+ERROR: test_10_validator_rejects_bool_delay_and_zero_weight (test_outputs.DispatchPipeTests.test_10_validator_rejects_bool_delay_and_zero_weight)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 123, in test_10_validator_rejects_bool_delay_and_zero_weight
+    self.validator.validate_scan_event(self._valid_event(delay_minutes=True))
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/validator.py", line 12, in validate_scan_event
+    raise NotImplementedError("validate_scan_event not implemented in baseline")
+NotImplementedError: validate_scan_event not implemented in baseline
+
+======================================================================
+ERROR: test_11_validator_rejects_unknown_hub_and_invalid_type (test_outputs.DispatchPipeTests.test_11_validator_rejects_unknown_hub_and_invalid_type)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 130, in test_11_validator_rejects_unknown_hub_and_invalid_type
+    self.validator.validate_scan_event(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._valid_event(hub_id="HUB-BAD"), known_hubs={"HUB-NORTH"}
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<PKG_ROOT>/environment/app/validator.py", line 12, in validate_scan_event
+    raise NotImplementedError("validate_scan_event not implemented in baseline")
+NotImplementedError: validate_scan_event not implemented in baseline
+
+======================================================================
+ERROR: test_12_validator_rejects_naive_timestamp_and_non_dict (test_outputs.DispatchPipeTests.test_12_validator_rejects_naive_timestamp_and_non_dict)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 139, in test_12_validator_rejects_naive_timestamp_and_non_dict
+    self.validator.validate_scan_event(self._valid_event(scanned_at_utc="2026-06-05T03:00:00"))
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/validator.py", line 12, in validate_scan_event
+    raise NotImplementedError("validate_scan_event not implemented in baseline")
+NotImplementedError: validate_scan_event not implemented in baseline
+
+======================================================================
+ERROR: test_13_validator_normalizes_utc_offset (test_outputs.DispatchPipeTests.test_13_validator_normalizes_utc_offset)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 145, in test_13_validator_normalizes_utc_offset
+    clean = self.validator.validate_scan_event(
+        self._valid_event(scanned_at_utc="2026-06-05T11:00:00+08:00")
+    )
+  File "<PKG_ROOT>/environment/app/validator.py", line 12, in validate_scan_event
+    raise NotImplementedError("validate_scan_event not implemented in baseline")
+NotImplementedError: validate_scan_event not implemented in baseline
+
+======================================================================
+ERROR: test_14_invalid_rows_quarantined_without_aborting_valid_rows (test_outputs.DispatchPipeTests.test_14_invalid_rows_quarantined_without_aborting_valid_rows)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 151, in test_14_invalid_rows_quarantined_without_aborting_valid_rows
+    res = self.agg.run_etl_batch(self.conn, as_of_utc="2026-06-05T04:00:00Z")
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_15_quarantine_event_is_idempotent_on_raw_seq (test_outputs.DispatchPipeTests.test_15_quarantine_event_is_idempotent_on_raw_seq)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 161, in test_15_quarantine_event_is_idempotent_on_raw_seq
+    q1 = self.dlq.quarantine_event(self.conn, 99, "E-99", "{}", "INVALID_DELAY", "neg", "2026-06-05T00:00:00Z")
+  File "<PKG_ROOT>/environment/app/dlq_box.py", line 20, in quarantine_event
+    raise NotImplementedError("quarantine_event not implemented in baseline")
+NotImplementedError: quarantine_event not implemented in baseline
+
+======================================================================
+ERROR: test_16_replay_dlq_event_repairs_and_updates_rollup (test_outputs.DispatchPipeTests.test_16_replay_dlq_event_repairs_and_updates_rollup)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 167, in test_16_replay_dlq_event_repairs_and_updates_rollup
+    self.agg.run_etl_batch(self.conn, as_of_utc="2026-06-05T04:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_18_late_scan_within_tolerance_is_accepted (test_outputs.DispatchPipeTests.test_18_late_scan_within_tolerance_is_accepted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 190, in test_18_late_scan_within_tolerance_is_accepted
+    self.agg.run_etl_batch(self.conn, lateness_tolerance_minutes=60, as_of_utc="2026-06-05T04:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_19_late_scan_outside_tolerance_is_quarantined (test_outputs.DispatchPipeTests.test_19_late_scan_outside_tolerance_is_quarantined)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 196, in test_19_late_scan_outside_tolerance_is_quarantined
+    res = self.agg.run_etl_batch(self.conn, lateness_tolerance_minutes=60, as_of_utc="2026-06-05T04:00:00Z")
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_20_exact_watermark_cutoff_boundary_accepted (test_outputs.DispatchPipeTests.test_20_exact_watermark_cutoff_boundary_accepted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 209, in test_20_exact_watermark_cutoff_boundary_accepted
+    self.agg.run_etl_batch(self.conn, lateness_tolerance_minutes=60, as_of_utc="2026-06-05T04:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_21_checkpoint_advances_monotonically (test_outputs.DispatchPipeTests.test_21_checkpoint_advances_monotonically)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 213, in test_21_checkpoint_advances_monotonically
+    res = self.agg.run_etl_batch(self.conn, as_of_utc="2026-06-05T04:00:00Z")
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_22_checkpoint_seq_regression_rejected (test_outputs.DispatchPipeTests.test_22_checkpoint_seq_regression_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 220, in test_22_checkpoint_seq_regression_rejected
+    self.agg.run_etl_batch(self.conn, as_of_utc="2026-06-05T04:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_23_checkpoint_watermark_regression_rejected (test_outputs.DispatchPipeTests.test_23_checkpoint_watermark_regression_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 225, in test_23_checkpoint_watermark_regression_rejected
+    self.agg.run_etl_batch(self.conn, as_of_utc="2026-06-05T04:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_24_chunked_paginated_etl_matches_single_pass (test_outputs.DispatchPipeTests.test_24_chunked_paginated_etl_matches_single_pass)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 232, in test_24_chunked_paginated_etl_matches_single_pass
+    self.agg.run_etl_batch(self.conn, limit=5, lateness_tolerance_minutes=180, as_of_utc="2026-06-05T04:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_25_duplicate_event_ids_skipped_not_double_counted (test_outputs.DispatchPipeTests.test_25_duplicate_event_ids_skipped_not_double_counted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 239, in test_25_duplicate_event_ids_skipped_not_double_counted
+    res = self.agg.run_etl_batch(self.conn, as_of_utc="2026-06-05T04:00:00Z")
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_26_idempotent_rerun_from_seq_zero_produces_identical_reports (test_outputs.DispatchPipeTests.test_26_idempotent_rerun_from_seq_zero_produces_identical_reports)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 244, in test_26_idempotent_rerun_from_seq_zero_produces_identical_reports
+    self.agg.run_etl_batch(self.conn, as_of_utc="2026-06-05T04:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_27_exact_parcel_and_delay_minute_conservation (test_outputs.DispatchPipeTests.test_27_exact_parcel_and_delay_minute_conservation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 251, in test_27_exact_parcel_and_delay_minute_conservation
+    self.agg.run_etl_batch(self.conn, as_of_utc="2026-06-05T04:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_28_sla_breach_boundary_strictly_greater_than_threshold (test_outputs.DispatchPipeTests.test_28_sla_breach_boundary_strictly_greater_than_threshold)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 258, in test_28_sla_breach_boundary_strictly_greater_than_threshold
+    self.agg.run_etl_batch(self.conn, sla_threshold_minutes=30, as_of_utc="2026-06-05T04:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_29_v1_report_keys_preserved_after_etl (test_outputs.DispatchPipeTests.test_29_v1_report_keys_preserved_after_etl)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 266, in test_29_v1_report_keys_preserved_after_etl
+    self.agg.run_etl_batch(self.conn, as_of_utc="2026-06-05T04:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_32_empty_batch_is_safe_noop (test_outputs.DispatchPipeTests.test_32_empty_batch_is_safe_noop)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 304, in test_32_empty_batch_is_safe_noop
+    self.agg.run_etl_batch(self.conn, as_of_utc="2026-06-05T04:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_33_lineage_chain_valid_after_batches (test_outputs.DispatchPipeTests.test_33_lineage_chain_valid_after_batches)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 313, in test_33_lineage_chain_valid_after_batches
+    self.agg.run_etl_batch(self.conn, limit=10, as_of_utc="2026-06-05T04:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_34_lineage_chain_detects_forged_prev_hash_with_recomputed_entry_hash (test_outputs.DispatchPipeTests.test_34_lineage_chain_detects_forged_prev_hash_with_recomputed_entry_hash)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 321, in test_34_lineage_chain_detects_forged_prev_hash_with_recomputed_entry_hash
+    self.agg.run_etl_batch(self.conn, as_of_utc="2026-06-05T04:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_35_lineage_chain_detects_tampered_payload_hash (test_outputs.DispatchPipeTests.test_35_lineage_chain_detects_tampered_payload_hash)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 336, in test_35_lineage_chain_detects_tampered_payload_hash
+    self.agg.run_etl_batch(self.conn, as_of_utc="2026-06-05T04:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_36_all_four_hub_rollups_exact_values (test_outputs.DispatchPipeTests.test_36_all_four_hub_rollups_exact_values)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 348, in test_36_all_four_hub_rollups_exact_values
+    self.agg.run_etl_batch(self.conn, as_of_utc="2026-06-05T04:00:00Z", sla_threshold_minutes=30)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_37_validator_rejects_missing_parcel_id (test_outputs.DispatchPipeTests.test_37_validator_rejects_missing_parcel_id)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 361, in test_37_validator_rejects_missing_parcel_id
+    self.validator.validate_scan_event(self._valid_event(parcel_id="  "))
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/validator.py", line 12, in validate_scan_event
+    raise NotImplementedError("validate_scan_event not implemented in baseline")
+NotImplementedError: validate_scan_event not implemented in baseline
+
+======================================================================
+ERROR: test_38_negative_lateness_tolerance_rejected (test_outputs.DispatchPipeTests.test_38_negative_lateness_tolerance_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 366, in test_38_negative_lateness_tolerance_rejected
+    self.agg.run_etl_batch(self.conn, lateness_tolerance_minutes=-10)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_39_replay_invalid_patch_leaves_dlq_quarantined (test_outputs.DispatchPipeTests.test_39_replay_invalid_patch_leaves_dlq_quarantined)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 369, in test_39_replay_invalid_patch_leaves_dlq_quarantined
+    self.agg.run_etl_batch(self.conn, as_of_utc="2026-06-05T04:00:00Z")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+ERROR: test_40_full_end_to_end_pipeline_lifecycle (test_outputs.DispatchPipeTests.test_40_full_end_to_end_pipeline_lifecycle)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 381, in test_40_full_end_to_end_pipeline_lifecycle
+    r1 = self.agg.run_etl_batch(self.conn, limit=10, lateness_tolerance_minutes=180, as_of_utc="2026-06-05T04:00:00Z")
+  File "<PKG_ROOT>/environment/app/hub_agg.py", line 49, in run_etl_batch
+    raise NotImplementedError("run_etl_batch not implemented in baseline")
+NotImplementedError: run_etl_batch not implemented in baseline
+
+======================================================================
+FAIL: test_17_normalize_utc_and_subtract_minutes_reject_naive (test_outputs.DispatchPipeTests.test_17_normalize_utc_and_subtract_minutes_reject_naive)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 183, in test_17_normalize_utc_and_subtract_minutes_reject_naive
+    self.assertEqual(self.db.normalize_utc("2026-06-05T08:00:00+08:00"), "2026-06-05T00:00:00Z")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: '2026-06-05T08:00:00+08:00' != '2026-06-05T00:00:00Z'
+- 2026-06-05T08:00:00+08:00
+?             ^      ^^^^^^
++ 2026-06-05T00:00:00Z
+?             ^      ^
+
+
+======================================================================
+FAIL: test_30_concurrent_12_thread_dedup_inserts_exactly_once (test_outputs.DispatchPipeTests.test_30_concurrent_12_thread_dedup_inserts_exactly_once)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PKG_ROOT>/tests/test_outputs.py", line 291, in test_30_concurrent_12_thread_dedup_inserts_exactly_once
+    self.assertEqual(sum(1 for x in inserted if x), 1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 != 1
+
+----------------------------------------------------------------------
+Ran 40 tests in 0.950s
+
+FAILED (failures=2, errors=29)

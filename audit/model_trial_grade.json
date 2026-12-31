@@ -1,0 +1,36 @@
+{
+  "trial_id": "dispatchpipe_blind_trial_01",
+  "isolated_inputs_only": true,
+  "seed_data_sha256": "2dff75ff358adcda59a12cc36857b7aec456ceca975760faed64a44e37b4cce2",
+  "seed_data_unchanged": true,
+  "wall_clock_seconds": 105,
+  "token_telemetry": "unavailable_from_local_runner",
+  "diff_summary": {
+    "added_lines": 420,
+    "removed_lines": 25,
+    "files": {
+      "db.py": "+46/-11",
+      "dedup_store.py": "+23/-2",
+      "dlq_box.py": "+52/-3",
+      "event_reader.py": "+24/-2",
+      "hub_agg.py": "+215/-5",
+      "validator.py": "+60/-2"
+    }
+  },
+  "unittest_suite": {
+    "initial_passed": 38,
+    "initial_note": "KeyError 'reason' in verify_lineage_chain error dict before spec/test clarification",
+    "passed": 40,
+    "total": 40,
+    "duration_ms": 1452,
+    "status": "OK"
+  },
+  "milestones": [
+    {"checkpoint": "m1", "passed": true, "duration_ms": 28},
+    {"checkpoint": "m2", "passed": true, "duration_ms": 41},
+    {"checkpoint": "m3", "passed": true, "duration_ms": 40},
+    {"checkpoint": "m4", "passed": true, "duration_ms": 131},
+    {"checkpoint": "m5", "passed": true, "duration_ms": 49}
+  ],
+  "overall_passed": true
+}
